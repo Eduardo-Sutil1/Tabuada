@@ -1,0 +1,14 @@
+C:\Estudos\GitHub\ProjetosIniciantes\Tabuada\bin\Debug\net9.0\Tabuada.exe
+C:\Estudos\GitHub\ProjetosIniciantes\Tabuada\bin\Debug\net9.0\Tabuada.deps.json
+C:\Estudos\GitHub\ProjetosIniciantes\Tabuada\bin\Debug\net9.0\Tabuada.runtimeconfig.json
+C:\Estudos\GitHub\ProjetosIniciantes\Tabuada\bin\Debug\net9.0\Tabuada.dll
+C:\Estudos\GitHub\ProjetosIniciantes\Tabuada\bin\Debug\net9.0\Tabuada.pdb
+C:\Estudos\GitHub\ProjetosIniciantes\Tabuada\obj\Debug\net9.0\Tabuada.GeneratedMSBuildEditorConfig.editorconfig
+C:\Estudos\GitHub\ProjetosIniciantes\Tabuada\obj\Debug\net9.0\Tabuada.AssemblyInfoInputs.cache
+C:\Estudos\GitHub\ProjetosIniciantes\Tabuada\obj\Debug\net9.0\Tabuada.AssemblyInfo.cs
+C:\Estudos\GitHub\ProjetosIniciantes\Tabuada\obj\Debug\net9.0\Tabuada.csproj.CoreCompileInputs.cache
+C:\Estudos\GitHub\ProjetosIniciantes\Tabuada\obj\Debug\net9.0\Tabuada.dll
+C:\Estudos\GitHub\ProjetosIniciantes\Tabuada\obj\Debug\net9.0\refint\Tabuada.dll
+C:\Estudos\GitHub\ProjetosIniciantes\Tabuada\obj\Debug\net9.0\Tabuada.pdb
+C:\Estudos\GitHub\ProjetosIniciantes\Tabuada\obj\Debug\net9.0\Tabuada.genruntimeconfig.cache
+C:\Estudos\GitHub\ProjetosIniciantes\Tabuada\obj\Debug\net9.0\ref\Tabuada.dll
